@@ -1,0 +1,134 @@
+[[cimCTE]]
+arch = "aarch64"
+git-tree-sha1 = "0352c4a6c4e5a907367cbf8f7da102251fd4dea2"
+os = "macos"
+
+    [[cimCTE.download]]
+    sha256 = "d83bc2619720368f7f8980c275ac731a178c67c5617a15f85d11eab2d8b8c879"
+    url = "https://github.com/JuliaBinaryWrappers/cimCTE_jll.jl/releases/download/cimCTE-v1.0.0+0/cimCTE.v1.0.0.aarch64-apple-darwin.tar.gz"
+[[cimCTE]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "ed5ed95a6a83a36952d04b21f8f171bfb4b768c2"
+libc = "glibc"
+os = "linux"
+
+    [[cimCTE.download]]
+    sha256 = "67e214c29b0fef3d15afafef2ede57ac7ca0191c2b512243e3a99048b34bc6cb"
+    url = "https://github.com/JuliaBinaryWrappers/cimCTE_jll.jl/releases/download/cimCTE-v1.0.0+0/cimCTE.v1.0.0.aarch64-linux-gnu-cxx11.tar.gz"
+[[cimCTE]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "3099602cbc054b120c20bac98fa4e7bcf1c89780"
+libc = "musl"
+os = "linux"
+
+    [[cimCTE.download]]
+    sha256 = "6d8a2d1e50f86b01a9495b5024dcd86f5809836cd69f91ea191184a3f8564ed6"
+    url = "https://github.com/JuliaBinaryWrappers/cimCTE_jll.jl/releases/download/cimCTE-v1.0.0+0/cimCTE.v1.0.0.aarch64-linux-musl-cxx11.tar.gz"
+[[cimCTE]]
+arch = "armv7l"
+call_abi = "eabihf"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "11ef7617c014d31a0d37cf6b0ad69869a660b8e4"
+libc = "glibc"
+os = "linux"
+
+    [[cimCTE.download]]
+    sha256 = "310cf416356f7fc1a0b995ae91641b0fb432f1328a23da5ddf5e71e1aab2592a"
+    url = "https://github.com/JuliaBinaryWrappers/cimCTE_jll.jl/releases/download/cimCTE-v1.0.0+0/cimCTE.v1.0.0.armv7l-linux-gnueabihf-cxx11.tar.gz"
+[[cimCTE]]
+arch = "armv7l"
+call_abi = "eabihf"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "4b72c46a7474f7f084e8470948bb91f02e39b9e8"
+libc = "musl"
+os = "linux"
+
+    [[cimCTE.download]]
+    sha256 = "5b5aeaddd8a8bb2e1c8d8c071b5a3c10090e522710cd6773f530494fd05239f6"
+    url = "https://github.com/JuliaBinaryWrappers/cimCTE_jll.jl/releases/download/cimCTE-v1.0.0+0/cimCTE.v1.0.0.armv7l-linux-musleabihf-cxx11.tar.gz"
+[[cimCTE]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "27994d7dc0c2aa3f2d903b398f06302d64134b9d"
+libc = "glibc"
+os = "linux"
+
+    [[cimCTE.download]]
+    sha256 = "d485fbbf08cfd7f8df6244705734012419200f85ae071f6c167d5834ede9b12f"
+    url = "https://github.com/JuliaBinaryWrappers/cimCTE_jll.jl/releases/download/cimCTE-v1.0.0+0/cimCTE.v1.0.0.i686-linux-gnu-cxx11.tar.gz"
+[[cimCTE]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "d88a811820ccaa9ff6584f0ac14c11e33d032692"
+libc = "musl"
+os = "linux"
+
+    [[cimCTE.download]]
+    sha256 = "87066a35402ab2f944942008e1d814537a9f21720dd60fedef12c279f7abe41d"
+    url = "https://github.com/JuliaBinaryWrappers/cimCTE_jll.jl/releases/download/cimCTE-v1.0.0+0/cimCTE.v1.0.0.i686-linux-musl-cxx11.tar.gz"
+[[cimCTE]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "46ea22c5a7df4e538d2edd404cf01be2b2749397"
+os = "windows"
+
+    [[cimCTE.download]]
+    sha256 = "27417a9af849522afb6d0ff7b84b2ee8264d6a33df14429f2a08158358d9453c"
+    url = "https://github.com/JuliaBinaryWrappers/cimCTE_jll.jl/releases/download/cimCTE-v1.0.0+0/cimCTE.v1.0.0.i686-w64-mingw32-cxx11.tar.gz"
+[[cimCTE]]
+arch = "powerpc64le"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "b9b0290d066d5d638aff5a1ad40244095aca6130"
+libc = "glibc"
+os = "linux"
+
+    [[cimCTE.download]]
+    sha256 = "7c2bca1c33ba218f5da5ed16fe7bba5d7c9faa6c7b2a1a395f27f1bdf4263c94"
+    url = "https://github.com/JuliaBinaryWrappers/cimCTE_jll.jl/releases/download/cimCTE-v1.0.0+0/cimCTE.v1.0.0.powerpc64le-linux-gnu-cxx11.tar.gz"
+[[cimCTE]]
+arch = "x86_64"
+git-tree-sha1 = "30b6368b3865664988fc5cca2de3fa2e6a08435b"
+os = "macos"
+
+    [[cimCTE.download]]
+    sha256 = "154d1b431a30853cb82a248e3bc5eaff4a15d5e9830168c82acfc4e27a1068bf"
+    url = "https://github.com/JuliaBinaryWrappers/cimCTE_jll.jl/releases/download/cimCTE-v1.0.0+0/cimCTE.v1.0.0.x86_64-apple-darwin.tar.gz"
+[[cimCTE]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "c3a9d8d7dae01f54b4d762134e69eebd7e66fa7c"
+libc = "glibc"
+os = "linux"
+
+    [[cimCTE.download]]
+    sha256 = "535179b5607f7a19d70cda77a6e908a206db2ffbc48fc5385be4ef787d773c92"
+    url = "https://github.com/JuliaBinaryWrappers/cimCTE_jll.jl/releases/download/cimCTE-v1.0.0+0/cimCTE.v1.0.0.x86_64-linux-gnu-cxx11.tar.gz"
+[[cimCTE]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "def8110afec7a735dbc0c6457f7e4bc4efcc3ed4"
+libc = "musl"
+os = "linux"
+
+    [[cimCTE.download]]
+    sha256 = "1dfcf9f036008c26ea66731f906e8f1063d6f077297cdcb72cc4993f3d5aecc3"
+    url = "https://github.com/JuliaBinaryWrappers/cimCTE_jll.jl/releases/download/cimCTE-v1.0.0+0/cimCTE.v1.0.0.x86_64-linux-musl-cxx11.tar.gz"
+[[cimCTE]]
+arch = "x86_64"
+git-tree-sha1 = "490fc74918895309f2c00e67e0a21f1f6592587d"
+os = "freebsd"
+
+    [[cimCTE.download]]
+    sha256 = "b0aca59dcff0460f966dc17de67d15a60307c421676456d941b31560623e92d5"
+    url = "https://github.com/JuliaBinaryWrappers/cimCTE_jll.jl/releases/download/cimCTE-v1.0.0+0/cimCTE.v1.0.0.x86_64-unknown-freebsd.tar.gz"
+[[cimCTE]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "8c7a55e43e2752d6a031d29949635c2a89c4fe2f"
+os = "windows"
+
+    [[cimCTE.download]]
+    sha256 = "b681da7ddcab9b57b96946ab68d5c5ebdd0215d332ef796fa8cab4c66625e8a0"
+    url = "https://github.com/JuliaBinaryWrappers/cimCTE_jll.jl/releases/download/cimCTE-v1.0.0+0/cimCTE.v1.0.0.x86_64-w64-mingw32-cxx11.tar.gz"
